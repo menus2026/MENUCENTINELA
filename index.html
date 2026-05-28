@@ -1,0 +1,5122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CENTINELA NIEVES Y CAFES</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#FFE5EC,#FFF6D6,#DFF7FF,#F3E8FF);
+display:flex;
+justify-content:center;
+padding:10px;
+}
+
+.titulo_secundario{
+  font-size:13px;
+  font-weight:700;
+  color:#6F6257;
+  text-align:center;
+
+  background:linear-gradient(
+  135deg,
+  #FFF8F4,
+  #F7ECE8
+  );
+
+  padding:11px;
+  border-radius:16px;
+  margin:12px 0;
+
+  border-left:4px solid #D4B06A;
+
+  box-shadow:
+  0 4px 12px rgba(0,0,0,0.06);
+
+  opacity:0.98;
+}
+
+.subtexto{
+  display:block;
+  font-size:12px;
+  font-weight:normal;
+  margin-top:5px;
+  color:#C69A9A;
+  opacity:0.8;
+}
+
+
+.logo-container{
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-bottom:15px;
+}
+
+.logo{
+  width:120px;
+  height:120px;
+  object-fit:cover;
+  border-radius:50%;
+
+  display:block;
+  margin:0 auto;
+}
+
+/* APP */
+
+#app{
+width:100%;
+max-width:430px;
+background:linear-gradient(180deg,#FFFFFF,#FFF9FD);
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 0 15px rgba(0,0,0,0.15);
+min-height:95vh;
+position:relative;
+}
+
+/* HEADER */
+.header{
+
+position:relative;
+
+background:
+linear-gradient(
+135deg,
+rgba(255,255,255,.95),
+rgba(255,248,252,.96),
+rgba(242,252,255,.96)
+);
+
+backdrop-filter:blur(12px);
+
+padding:10px 10px 8px;
+
+text-align:center;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+
+border-bottom:1px solid rgba(255,192,203,.18);
+
+overflow:hidden;
+
+box-shadow:
+0 4px 20px rgba(0,0,0,.04);
+
+}
+
+
+/* DECORACIONES HEADER */
+
+.header::before{
+content:"🧋";
+position:absolute;
+top:18px;
+left:22px;
+font-size:26px;
+opacity:.22;
+transform:rotate(-12deg);
+}
+
+.header::after{
+content:"🍹";
+position:absolute;
+top:24px;
+right:24px;
+font-size:24px;
+opacity:.28;
+transform:rotate(10deg);
+}
+
+.logo-container::before{
+content:"🥞";
+position:absolute;
+left:-28px;
+top:18px;
+font-size:24px;
+opacity:.22;
+transform:rotate(-10deg);
+}
+
+.logo-container::after{
+content:"🍦";
+position:absolute;
+right:-28px;
+bottom:12px;
+font-size:22px;
+opacity:.25;
+transform:rotate(8deg);
+}
+
+/* DECORACIONES EXTRA */
+
+.header .extra1{
+position:absolute;
+bottom:18px;
+left:18px;
+font-size:20px;
+opacity:.18;
+}
+
+.header .extra2{
+position:absolute;
+bottom:16px;
+right:18px;
+font-size:18px;
+opacity:.18;
+}
+
+
+.header h1{
+
+margin:0;
+font-size:14px;
+color:#FF3F9E;
+letter-spacing:1px;
+line-height:1.3;
+font-family:'Fredoka', sans-serif;
+font-weight:600;
+text-shadow:0 2px 4px rgba(198,167,105,.18);
+}
+
+.header p{
+margin-top:8px;
+font-size:14px;
+color:#C69A4B;
+letter-spacing:1px;
+font-family:'Fredoka', sans-serif;
+font-weight:500;
+}
+
+/* PAGES */
+
+.page{
+display:none;
+padding:20px;
+animation:fade .3s;
+background:#fffdf9;
+min-height:100vh;
+}
+
+.active{
+display:block;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(10px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* BOTONES P */
+
+.btn{
+
+position:relative;
+overflow:hidden;
+background:
+linear-gradient(
+135deg,
+#FFF5F7,
+#E8F9FF,
+#FFF4CC
+);
+
+border:none;
+width:100%;
+padding:18px 20px;
+margin:14px 0;
+border-radius:24px;
+font-size:18px;
+font-weight:600;
+cursor:pointer;
+transition:.25s;
+color:#6A4E3D;
+font-family:'Fredoka', sans-serif;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+border:1px solid rgba(126,214,255,.35);
+box-shadow:
+0 4px 12px rgba(0,0,0,.05);
+
+}
+
+.btn.agregar:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(255,105,180,0.35);
+}
+
+.btn.agregar:hover::before{
+  left:120%;
+}
+
+
+.btn.agregar:hover{
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(255,105,180,0.35);
+}
+
+.btn.agregar:active{
+  transform: scale(0.97);
+}
+
+/* click */
+.btn.agregar:active{
+  transform: scale(0.97);
+}
+
+/* HOVER */
+.btn:hover{
+
+
+transform:
+translateY(-2px)
+scale(1.02);
+
+box-shadow:
+0 10px 22px rgba(255,45,141,.10);
+
+color:#FF2D8D;
+
+}
+
+/* CLICK */
+
+.btn:active{
+transform:scale(.96);
+}
+
+/* EFECTO B.carrito-header{RILLO */
+
+.btn::before{
+
+content:'';
+
+position:absolute;
+
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:
+rgba(255,255,255,.3);
+transition:.5s;
+
+}
+
+.btn:hover::before{
+left:100%;
+}
+
+/* BOTÓN SELECCIONADO */
+
+.selected{
+
+background:
+linear-gradient(
+135deg,
+#FF1493,
+#19C6E6
+) !important;
+
+color:white !important;
+
+transform:scale(1.04);
+
+box-shadow:
+0 0 20px rgba(199,188,174,.35);
+
+}
+
+.back{
+background:#E8E3DD;
+color:#5F5F5F;
+}
+
+
+/* ITEMS */
+
+.item{
+background:#FFF7F2;
+padding:15px;
+border-radius:15px;
+margin:10px 0;
+font-size:16px;
+font-weight:bold;
+color:#5F5F5F;
+border-left:6px solid #19C6E6;
+text-align:center;
+}
+
+
+/* FOOTER */
+
+.footer{
+padding:20px;
+text-align:center;
+font-size:14px;
+color:#c48b9f;
+}
+
+/* BOTON CARRITO */
+
+
+#cartBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+width:65px;
+height:65px;
+background:linear-gradient(135deg,#E77AAE,#F5A8CB,#FFD8E9);
+color:white;
+font-size:24px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+cursor:pointer;
+box-shadow:0 6px 16px rgba(0,0,0,0.25);
+z-index:999;
+transition:.25s;
+animation:pulse 2s infinite;
+border:3px solid rgba(255,255,255,.6);
+}
+
+#cartBtn:hover{
+transform:scale(1.12);
+filter:brightness(1.05);
+}
+
+
+
+/* BOTON AJUSTES */
+
+
+#adminBtn{
+position:fixed;
+bottom:95px;
+right:20px;
+width:65px;
+height:65px;
+background:linear-gradient(135deg,#D97BAA,#EFB2CF,#FFE3F0);
+color:white;
+font-size:28px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+cursor:pointer;
+box-shadow:0 6px 16px rgba(0,0,0,0.25);
+z-index:999;
+transition:.25s;
+border:3px solid rgba(255,255,255,.6);
+}
+
+#adminBtn:hover{
+transform:scale(1.12);
+filter:brightness(1.05);
+}
+
+
+/* PULSE */
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+
+
+/* CONTADOR */
+
+#contador{
+position:fixed;
+bottom:70px;
+right:25px;
+background:#CFA16A;
+color:white;
+width:28px;
+height:28px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:14px;
+font-weight:bold;
+z-index:1000;
+}
+
+/* TOAST */
+
+#toast{
+position:fixed;
+bottom:100px;
+left:50%;
+transform:translateX(-50%);
+background:#8C7567;
+color:white;
+padding:12px 20px;
+border-radius:12px;
+font-size:14px;
+opacity:0;
+pointer-events:none;
+transition:.3s;
+z-index:2000;
+}
+
+#toast.show{
+opacity:1;
+bottom:120px;
+}
+
+.carrito-card{
+background:#fffdf8;
+border-radius:18px;
+padding:15px;
+margin:12px 0;
+border-left:6px solid #D4B06A;
+box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.carrito-header{
+font-weight:bold;
+color:#ff4fa3;
+font-size:14px;
+margin-bottom:8px;
+}
+
+.carrito-nombre{
+font-size:16px;
+font-weight:bold;
+color:#8C6B61;
+margin-bottom:8px;
+}
+
+.carrito-detalle{
+font-size:13px;
+color:#c48b9f;
+line-height:1.5;
+margin-bottom:10px;
+}
+
+.carrito-precio{
+font-size:16px;
+color:#b8860b;
+margin-bottom:10px;
+}
+
+
+/* === ZONAS === */
+
+.zonas-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+
+margin-bottom:20px;
+
+}
+
+.zona-card{
+
+background:
+linear-gradient(
+135deg,
+#FFF8F4,
+#F5EDE8
+);
+
+padding:15px;
+border-radius:18px;
+
+text-align:center;
+
+cursor:pointer;
+transition:.25s;
+
+border:2px solid transparent;
+
+box-shadow:
+0 4px 12px rgba(0,0,0,.06);
+
+}
+
+.zona-card:hover{
+
+transform:
+translateY(-2px)
+scale(1.03);
+
+}
+
+.zona-nombre{
+
+font-size:14px;
+font-weight:bold;
+color:#6F6257;
+
+margin-bottom:8px;
+
+}
+
+.zona-precio{
+
+font-size:15px;
+font-weight:bold;
+color:#FF1493;
+
+}
+
+/* ================= SELECCIONADO ================= */
+
+.opcion-card.selected,
+.zona-card.selected{
+
+background:
+linear-gradient(
+135deg,
+#D9B8AE,
+#CDAE84
+) !important;
+
+border:2px solid #C69A4B;
+
+transform:scale(1.03);
+
+}
+
+.opcion-card.selected .opcion-titulo,
+.opcion-card.selected .opcion-texto,
+.zona-card.selected .zona-nombre,
+.zona-card.selected .zona-precio{
+
+color:white;
+
+}
+
+
+.opciones-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+margin:15px 0;
+}
+
+.opcion-card{
+background:linear-gradient(135deg,#FFF8F4,#F5EDE8);
+padding:15px;
+border-radius:18px;
+cursor:pointer;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+text-align:center;
+transition:.2s;
+border:2px solid transparent;
+}
+
+.opcion-icono{
+font-size:28px;
+margin-bottom:8px;
+}
+
+.opcion-titulo{
+font-weight:bold;
+color:#6F6257;
+}
+
+.opcion-texto{
+font-size:12px;
+color:#C69A4B;
+margin-top:5px;
+}
+
+
+
+
+.header::before{
+filter:drop-shadow(0 0 6px rgba(255,255,255,.5));
+}
+
+.logo-container::after{
+filter:drop-shadow(0 0 8px rgba(255,255,255,.6));
+}
+
+
+.header .extra3{
+position:absolute;
+top:70px;
+left:8px;
+font-size:18px;
+opacity:.15;
+transform:rotate(-8deg);
+}
+
+.header .extra4{
+position:absolute;
+top:78px;
+right:8px;
+font-size:18px;
+opacity:.15;
+transform:rotate(8deg);
+}
+
+.header .extra5{
+position:absolute;
+bottom:55px;
+left:50%;
+transform:translateX(-50%);
+font-size:16px;
+opacity:.14;
+}
+
+
+/* EXTRA COLORFUL EFFECTS */
+
+.header{
+border-bottom:2px solid rgba(255,105,180,.18);
+}
+
+.btn{
+background:linear-gradient(135deg,#FFF0F6,#E6FAFF,#FFF5C9,#F3E8FF);
+}
+
+.btn:hover{
+box-shadow:0 12px 28px rgba(255,105,180,.22);
+}
+
+.titulo_secundario{
+background:linear-gradient(135deg,#FFF0F7,#E9FBFF,#FFF4D9);
+}
+
+.footer{
+font-weight:bold;
+letter-spacing:1px;
+}
+
+.logo{
+border:6px solid rgba(255,255,255,.7);
+box-shadow:0 10px 25px rgba(255,105,180,.18);
+}
+
+</style>
+
+
+<style id="extraColors">
+
+.page{
+background:linear-gradient(180deg,#FFFDFB,#FFF4FA,#FFFBE7);
+}
+
+.item{
+background:linear-gradient(135deg,#FFF7FB,#FFF6D9,#EEF9FF);
+border-left:6px solid #FF7AB6;
+}
+
+.carrito-card{
+background:linear-gradient(135deg,#FFFFFF,#FFF8F4,#FFF0FA);
+}
+
+.btn.agregar{
+background:linear-gradient(135deg,#FFE1EF,#FFF2B8,#DFF7FF,#F4E5FF);
+}
+
+.btn.back{
+background:linear-gradient(135deg,#F1F1F1,#D9D9D9);
+color:#555;
+}
+
+#toast{
+background:linear-gradient(135deg,#FF76B7,#FFC857);
+}
+
+</style>
+
+
+<style id="moreColor">
+
+body{
+background:
+linear-gradient(
+135deg,
+#FFEFEF,
+#FFF7D6,
+#E9FBFF,
+#F7ECFF,
+#FFF4FA
+) !important;
+background-size:400% 400%;
+animation:fondoAnimado 14s ease infinite;
+}
+
+@keyframes fondoAnimado{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.header h1{
+color:#FF5C96;
+}
+
+.btn{
+background:
+linear-gradient(
+135deg,
+#FFF5FA,
+#FFF2C9,
+#E4FAFF,
+#F5EBFF
+) !important;
+}
+
+.item{
+background:
+linear-gradient(
+135deg,
+#FFF8FB,
+#FFF6D9,
+#F1FCFF
+);
+}
+
+.carrito-card{
+background:
+linear-gradient(
+135deg,
+#FFFFFF,
+#FFF8F1,
+#FFF2FA
+);
+}
+
+.titulo_secundario{
+background:
+linear-gradient(
+135deg,
+#FFF6FB,
+#FFF4CF,
+#ECFAFF
+);
+}
+
+</style>
+
+
+<style id="megaColorido">
+
+body{
+background:
+linear-gradient(
+135deg,
+#FFDDEB,
+#FFF1B8,
+#DFF9FF,
+#F5D9FF,
+#FFE8C8,
+#D9FFF2
+) !important;
+background-size:600% 600%;
+animation:fondoRainbow 18s ease infinite;
+}
+
+@keyframes fondoRainbow{
+0%{background-position:0% 50%;}
+25%{background-position:50% 100%;}
+50%{background-position:100% 50%;}
+75%{background-position:50% 0%;}
+100%{background-position:0% 50%;}
+}
+
+#app{
+background:linear-gradient(180deg,#FFFFFF,#FFF9FC,#FFFDF2);
+}
+
+.header{
+background:
+linear-gradient(
+135deg,
+rgba(255,235,245,.98),
+rgba(255,247,196,.95),
+rgba(223,248,255,.95),
+rgba(245,225,255,.95)
+) !important;
+
+box-shadow:
+0 8px 25px rgba(255,105,180,.10);
+}
+
+.header h1{
+font-size:26px;
+text-shadow:
+0 3px 8px rgba(255,105,180,.18);
+}
+
+.btn{
+background:
+linear-gradient(
+135deg,
+#FFF0F8,
+#FFF0B5,
+#DDF8FF,
+#F2E3FF,
+#FFE2F0
+) !important;
+
+border:1px solid rgba(255,182,193,.35);
+box-shadow:
+0 6px 14px rgba(0,0,0,.06);
+}
+
+.btn:hover{
+transform:translateY(-4px) scale(1.04);
+box-shadow:
+0 15px 30px rgba(255,105,180,.22);
+}
+
+.item{
+background:
+linear-gradient(
+135deg,
+#FFF5FA,
+#FFF6C9,
+#E8FBFF,
+#F9EFFF
+) !important;
+
+border-left:6px solid #FF69B4;
+}
+
+.carrito-card{
+background:
+linear-gradient(
+135deg,
+#FFFFFF,
+#FFF2F8,
+#FFF7D6,
+#EFFFFF
+) !important;
+}
+
+.titulo_secundario{
+background:
+linear-gradient(
+135deg,
+#FFF0F7,
+#FFF2B2,
+#E3FAFF,
+#F4E7FF
+) !important;
+
+border-left:5px solid #FF78B2;
+}
+
+.logo{
+box-shadow:
+0 12px 30px rgba(255,105,180,.20),
+0 0 20px rgba(255,223,120,.16);
+}
+
+.footer{
+background:
+linear-gradient(
+135deg,
+#FFF1F8,
+#FFF6D8
+);
+
+padding:16px;
+border-radius:18px;
+margin:10px;
+}
+
+
+.opcion-select{
+background:linear-gradient(135deg,#FFF0F8,#FFF8D9,#E8FAFF);
+border:none;
+padding:10px 14px;
+margin:6px;
+border-radius:14px;
+cursor:pointer;
+font-weight:bold;
+color:#6F6257;
+
+display:inline-flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.carrito-card div{
+text-align:center;
+}
+
+.carrito-card{
+text-align:center;
+}
+
+.opcion-select.activo{
+background:linear-gradient(135deg,#FF69B4,#19C6E6);
+color:white;
+}
+
+</style>
+
+</head>
+<body>
+
+<div id="app">
+
+<!-- ==================== ENCABEZADO ===================== -->
+
+<div class="header">
+
+<div class="logo-container">
+<img src="https://i.pinimg.com/736x/8c/e5/fd/8ce5fd97300518eaf2c96eb11aa90d10.jpg" class="logo">
+</div>
+
+<h1>CENTINELA NIEVES Y CAFES</h1>
+<p> POSTRES & HELADOS </p>
+
+<div class="extra1">🧇</div>
+<div class="extra2">🍧</div>
+
+<div class="extra3">🥤</div>
+<div class="extra4">🍨</div>
+<div class="extra5">🧋🍦🥞</div>
+
+
+</div>
+
+
+<!-- ====================== INICIO ========================= -->
+
+<div class="page active" id="inicio">
+
+<div id="menuCategorias"></div>
+
+<button class="btn"
+onclick="showPage('carrito')">
+🧋 VER CARRITO
+</button>
+
+</div>
+
+
+<!==================== CAFES ========================> 
+
+<div class="page" id="cafe">
+
+<div class="titulo_secundario">
+☕ CAFÉS
+</div>
+
+<div id="contenedorCafe"></div>
+
+<button class="btn back"
+onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== FRAPPES ========================> 
+
+<div class="page" id="frappes">
+
+<div class="titulo_secundario">
+🧋 FRAPPES
+</div>
+
+<div id="contenedorFrappes"></div>
+
+<button class="btn back"
+onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== BEBIDAS ========================> 
+
+<div class="page" id="bebidas">
+
+<div class="titulo_secundario">
+🥤 BEBIDAS
+</div>
+
+<div id="contenedorBebidas"></div>
+
+<button class="btn back"
+onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== SNACKS ========================> 
+
+<div class="page" id="snacks">
+
+<div class="titulo_secundario"> 
+🍟 SNACKS
+</div>
+
+<div id="contenedorSnacks"></div>
+
+<button class="btn back"
+onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== CREPAS DULCES ========================> 
+
+<div class="page" id="crepas_dulces">
+
+<div class="titulo_secundario">
+🍓 CREPAS DULCES
+</div>
+
+<div id="contenedorCrepasDulces"></div>
+
+<button class="btn back"
+onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+
+<!==================== NIEVES BASE LECHE ========================> 
+
+<div class="page" id="nieves_base_leche">
+
+<div class="titulo_secundario"> 
+🍦 NIEVES BASE LECHE
+</div>
+
+<div id="contenedorNievesBaseLeche"></div>
+
+<button class="btn back" onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+
+<!==================== NIEVES BASE AGUA ========================> 
+
+<div class="page" id="nieves_base_agua">
+
+<div class="titulo_secundario"> 
+🧊 NIEVES BASE AGUA
+</div>
+
+<div id="contenedorNievesBaseAgua"></div>
+
+<button class="btn back" onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== BOLIS BASE LECHE ========================> 
+
+<div class="page" id="bolis_base_leche">
+
+<div class="titulo_secundario"> 
+🥛 BOLIS BASE LECHE
+</div>
+
+<div id="contenedorBolisBaseLeche"></div>
+
+<button class="btn back" onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== BOLIS BASE AGUA ========================> 
+
+<div class="page" id="bolis_base_agua">
+
+<div class="titulo_secundario">
+💧 BOLIS BASE AGUA
+</div>
+
+<div id="contenedorBolisBaseAgua"></div>
+
+<button class="btn back" onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== PALETAS BASE LECHE ========================> 
+
+<div class="page" id="paletas_base_leche">
+
+<div class="titulo_secundario"> 
+🍨 PALETAS BASE LECHE
+</div>
+
+<div id="contenedorPaletasBaseLeche"></div>
+
+<button class="btn back" onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== PALETAS BASE AGUA ========================> 
+
+<div class="page" id="paletas_base_agua">
+
+<div class="titulo_secundario">
+🍭 PALETAS BASE AGUA
+</div>
+
+<div id="contenedorPaletasBaseAgua"></div>
+
+<button class="btn back" onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+
+<!==================== ZONA PET ========================> 
+
+<div class="page" id="zona_pet">
+
+<div class="titulo_secundario">🍹 
+🐶 ZONA PET
+</div>
+
+<div id="contenedorZonaPet"></div>
+
+<button class="btn back" onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== CARRITO ========================> 
+
+<div class="page" id="carrito">
+
+<div class="item">
+🧋 🛒 TU PEDIDO
+</div>
+
+<div id="listaCarrito"></div>
+
+<div class="item" id="totalCarrito">
+TOTAL: $0
+</div>
+
+<!-- ================= SERVICIO ================= -->
+
+<div class="titulo_secundario">🍹 
+🚚 TIPO DE SERVICIO
+<span class="subtexto">
+Selecciona cómo recibirás tu pedido
+</span>
+</div>
+
+<div class="opciones-grid">
+
+<div class="opcion-card servicioBtn"
+onclick="seleccionarTipo(this,'1')">
+
+<div class="opcion-icono">
+🏪
+</div>
+
+<div class="opcion-info">
+
+<div class="opcion-titulo">
+CONSUMO EN LOCAL
+</div>
+
+<div class="opcion-texto">
+CONSUMO EN LOCAL
+</div>
+
+</div>
+</div>
+
+<div class="opcion-card servicioBtn"
+onclick="seleccionarTipo(this,'2')">
+
+<div class="opcion-icono">
+🏪
+</div>
+
+<div class="opcion-info">
+
+<div class="opcion-titulo">
+RECOGE EN LOCAL
+</div>
+
+<div class="opcion-texto">
+RECOGE TU PEDIDO EN LOCAL
+</div>
+
+</div>
+</div>
+
+</div>
+
+
+<!-- BOTÓN FINAL -->
+
+<button class="btn"
+onclick="enviarPedido()">
+📲 ENVIAR PEDIDO
+</button>
+
+<button class="btn back"
+onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!-- ================= ADMIN ================= -->
+
+<div class="page" id="admin">
+
+<div class="titulo_secundario">🍹 
+🍧 MODO PROPIETARIO
+</div>
+
+<div class="item">
+INGRESA CONTRASEÑA
+</div>
+
+<input id="adminPass"
+type="password"
+placeholder="Contraseña"
+style="
+width:100%;
+padding:12px;
+border-radius:12px;
+border:1px solid #ccc;
+margin:10px 0;
+">
+
+<button class="btn"
+onclick="verificarAdmin()">
+ENTRAR
+</button>
+
+<button class="btn back"
+onclick="showPage('inicio')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== AJUSTES ========================> 
+
+<div class="page" id="ajustes">
+
+<div class="titulo_secundario">🍹 
+⚙️ PANEL DE AJUSTES
+</div>
+
+<button class="btn"
+onclick="mostrarListaEditarPrecios()">
+💲 CAMBIAR PRECIOS
+</button>
+
+<button class="btn"
+onclick="showPage('agregar_producto')">
+➕ AGREGAR PRODUCTOS
+</button>
+
+<button class="btn"
+onclick="mostrarEliminarProductos()">
+❌ ELIMINAR PRODUCTO
+</button>
+
+<button class="btn"
+onclick="modoAgotarProductos()">
+🚫 AGOTAR PRODUCTO
+</button>
+
+<button class="btn back"
+onclick="salirModoPropietario()">
+
+🚪 SALIR DEL MODO PROPIETARIO
+
+</button>
+
+</div>
+
+<!==================== EDITAR PRECIOS ========================> 
+
+<div class="page" id="editar_precios">
+
+<div class="titulo_secundario">🍹 
+💲 CAMBIAR PRECIOS
+</div>
+
+<div id="contenedorEditarPrecios"></div>
+
+<div id="accionesEditarPrecio"></div>
+
+<button class="btn back"
+onclick="showPage('ajustes')">
+⬅ VOLVER
+</button>
+
+</div>
+
+
+
+<!==================== ELIMINAR PRODUCTO ========================> 
+
+<div class="page" id="eliminar_producto">
+
+<div class="titulo_secundario">🍹 
+❌ ELIMINAR PRODUCTO
+</div>
+
+<div id="contenedorEliminarProductos"></div>
+
+<div id="accionesEliminarProducto"></div>
+
+<button class="btn back"
+onclick="showPage('ajustes')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<div class="footer">
+CENTINELA NIEVES Y CAFES
+</div>
+
+<!==================== AGREGAR PRODUCTO ========================> 
+
+<div class="page" id="agregar_producto">
+
+<div class="titulo_secundario">🍹 
+➕ AGREGAR PRODUCTO
+</div>
+
+<input id="nuevoNombre"
+type="text"
+placeholder="NOMBRE DEL PRODUCTO"
+style="
+width:100%;
+padding:12px;
+border-radius:12px;
+border:1px solid #ccc;
+margin:10px 0;
+box-sizing:border-box;
+">
+
+<input id="nuevoDetalle"
+type="text"
+placeholder="DESCRIPCIÓN"
+style="
+width:100%;
+padding:12px;
+border-radius:12px;
+border:1px solid #ccc;
+margin:10px 0;
+box-sizing:border-box;
+">
+
+<input id="nuevoPrecio"
+type="number"
+placeholder="PRECIO"
+style="
+width:100%;
+padding:12px;
+border-radius:12px;
+border:1px solid #ccc;
+margin:10px 0;
+box-sizing:border-box;
+">
+
+<button class="btn"
+onclick="guardarDatosProducto()">
+💾 GUARDAR DATOS
+</button>
+
+<div id="categoriasAgregar"></div>
+
+<button class="btn back"
+onclick="showPage('ajustes')">
+⬅ VOLVER
+</button>
+
+</div>
+
+<!==================== BOTON CARRITO ========================> 
+
+<div id="adminBtn"
+onclick="showPage('admin')">
+⚙️
+</div>
+
+<div id="cartBtn"
+onclick="showPage('carrito')">
+🛒
+</div>
+
+<div id="contador">
+0
+</div>
+
+<div id="toast">
+PRODUCTO AGREGADO
+</div>
+
+
+
+</div>
+
+
+<!==================== SCRIPT ========================> 
+
+<script>
+
+/* ================= CATEGORIAS ================= */
+
+let categorias = [
+
+{
+id:"cafe",
+nombre:"☕ CAFE",
+activo:true
+},
+
+{
+id:"frappes",
+nombre:"🧋 FRAPPES",
+activo:true
+},
+
+{
+id:"bebidas",
+nombre:"🥤 BEBIDAS",
+activo:true
+},
+
+{
+id:"snacks",
+nombre:"🍟 SNACKS",
+activo:true
+},
+
+{
+id:"crepas_dulces",
+nombre:"🍓 CREPAS DULCES",
+activo:true
+},
+
+{
+id:"nieves_base_leche",
+nombre:"🍦 NIEVES BASE LECHE",
+activo:true
+},
+
+{
+id:"nieves_base_agua",
+nombre:"🧊 NIEVES BASE AGUA",
+activo:true
+},
+
+{
+id:"bolis_base_leche",
+nombre:"🥛 BOLIS BASE LECHE",
+activo:true
+},
+
+{
+id:"bolis_base_agua",
+nombre:"💧 BOLIS BASE AGUA",
+activo:true
+},
+
+{
+id:"paletas_base_leche",
+nombre:"🍨 PALETAS BASE LECHE",
+activo:true
+},
+
+{
+id:"paletas_base_agua",
+nombre:"🍭 PALETAS BASE AGUA",
+activo:true
+},
+
+
+{
+id:"zona_pet",
+nombre:"🐶 ZONA PET",
+activo:true
+}
+
+];
+
+/* ================= RENDER MENU ================= */
+
+function renderMenu(){
+
+let contenedor =
+document.getElementById("menuCategorias");
+
+contenedor.innerHTML = "";
+
+categorias.forEach(categoria=>{
+
+if(categoria.activo){
+
+contenedor.innerHTML += `
+
+<button class="btn"
+onclick="showPage('${categoria.id}')">
+
+${categoria.nombre}
+
+</button>
+
+`;
+
+}
+
+});
+
+}
+
+
+/* ================= PRODUCTOS ================= */
+
+// VARIABLES GLOBALES
+let tamañoSeleccionado = null;
+let botonesTamaños = [];
+
+// FUNCIÓN TAMAÑOS (SOLO UNA)
+function mostrarTamaños(producto) {
+  let contenedor = document.createElement("div");
+  botonesTamaños = [];
+
+  producto.tamaños.forEach(t => {
+    let btn = document.createElement("button");
+    btn.innerText = `${t.nombre} - $${t.precio}`;
+
+    btn.onclick = () => {
+
+      botonesTamaños.forEach(b => b.classList.remove("activo"));
+
+      btn.classList.add("activo");
+
+      tamañoSeleccionado = t;
+
+      console.log("Tamaño elegido:", tamañoSeleccionado);
+    };
+
+    botonesTamaños.push(btn);
+    contenedor.appendChild(btn);
+  });
+
+  return contenedor;
+}
+
+
+
+// PRODUCTOS
+let productos = {
+ 
+cafes:[
+
+{
+nombre:'AMERICANO ☕️',
+
+agotado:false,
+
+usaSabores:false,
+usaLeche:false,
+
+tamaños:[
+{nombre:'UNICO',precio:35}
+]
+
+},
+
+{
+nombre:'CAPPUCHINO ☕️',
+
+agotado:false,
+
+usaSabores:true,
+usaLeche:true,
+
+sabores:[
+'CARAMELO',
+'MOKA',
+'AVELLANA',
+'VAINILLA'
+],
+
+leches:[
+'ENTERA',
+'DESLACTOSADA'
+],
+
+tamaños:[
+{nombre:'CH',precio:60},
+{nombre:'GRD',precio:67}
+]
+
+},
+
+{
+nombre:'LATTE ☕️',
+
+agotado:false,
+
+usaSabores:true,
+usaLeche:true,
+
+sabores:[
+'CARAMELO',
+'MOKA',
+'AVELLANA',
+'VAINILLA'
+],
+
+leches:[
+'ENTERA',
+'DESLACTOSADA'
+],
+
+tamaños:[
+{nombre:'CH',precio:60},
+{nombre:'GRD',precio:67}
+]
+
+},
+
+{
+nombre:'A LAS ROCAS ☕️',
+
+agotado:false,
+
+usaSabores:true,
+usaLeche:true,
+
+sabores:[
+'CARAMELO',
+'MOKA',
+'AVELLANA',
+'VAINILLA'
+],
+
+leches:[
+'ENTERA',
+'DESLACTOSADA'
+],
+
+tamaños:[
+{nombre:'CH',precio:60},
+{nombre:'GRD',precio:67}
+]
+
+}
+
+],
+
+frappes: [
+
+{
+nombre: 'FRAPPE 🧋',
+agotado: false,
+sabores: [
+'CARAMELO',
+'MOKA',
+'AVELLANA',
+'VAINILLA'
+],
+
+leches: [
+'ENTERA',
+'DESLACTOSADA'
+ ],
+
+tamaños: [
+{ nombre: 'CH', precio: 70 },
+{ nombre: 'GRD', precio: 78 }
+]
+
+}
+
+],
+
+
+bebidas:[
+
+{
+nombre:'MALTEADA 🥛',
+
+agotado:false,
+
+sabores:[
+'FERRERO',
+'CAJETA',
+'NUEZ',
+'COCO',
+'CHONGO ZAMORANO',
+'CHOCOLATE',
+'VAINILLA',
+'TARO',
+'MAMEY',
+'QUESO PHILADELPHIA',
+'FRESAS CON CREMA',
+'CREMA DE MANGO',
+'GALLETA OREO',
+'CREMA DE GUAYABA',
+'ALGODON DE AZUCAR'
+],
+
+tamaños:[
+
+{nombre:'CH',precio:70},
+
+{nombre:'GRD',precio:78}
+
+]
+
+},
+
+{
+nombre:'SMOOTHIE 🍓',
+
+agotado:false,
+
+sabores:[
+'FRUTOS ROJOS',
+'FRESA',
+'LIMON',
+'GUANABANA',
+'MANGO',
+'MARACUYA'
+],
+
+tamaños:[
+
+{nombre:'CH',precio:70},
+
+{nombre:'GRD',precio:78}
+
+]
+
+},
+
+{
+nombre:'CHOCOLATE CALIENTE ☕',
+
+agotado:false,
+
+usaLeche:true,
+
+leches:[
+'ENTERA',
+'DESLACTOSADA'
+],
+
+sabores:['CLASICO'],
+
+tamaños:[
+
+{nombre:'UNICO',precio:35}
+
+]
+
+},
+
+{
+nombre:'TISANA 🍵',
+
+agotado:false,
+sabores: ['FRUTOS ROJOS', 'MARACUYA'],
+tamaños:[
+
+{nombre:'UNICO',precio:45}
+
+]
+
+},
+
+{
+nombre:'AFFOGATO 🍨☕',
+agotado:false,
+sabores:['CLASICO'],
+tamaños:[
+{nombre:'UNICO',precio:55}
+
+]
+
+},
+
+{
+nombre:'SODA ITALIANA 🥤',
+
+agotado:false,
+
+sabores:[
+'MANZANA VERDE',
+'BLUE BERRY',
+'GRANADA',
+'NARANJA ROJA',
+'MANDARINA',
+'MARACUYA'
+],
+
+tamaños:[
+
+{nombre:'CH',precio:65},
+
+{nombre:'GRD',precio:70}
+
+]
+
+}
+
+],
+ 
+snacks:[
+
+{
+nombre:'PAPA DORADA 🍟',
+
+agotado:false,
+
+sabores:['CLASICA'],
+
+opcionales:[
+'SALSA MAGGI',
+'SALSA INGLESA',
+'CHILE ESPECIAL',
+'CHILE COSTA BRAVA',
+'SAL Y LIMON'
+],
+
+tamaños:[
+
+{nombre:'UNICO',precio:36}
+
+]
+
+},
+
+{
+nombre:'DURITOS 🌶️',
+
+agotado:false,
+
+sabores:['CLASICOS'],
+
+opcionales:[
+'SALSA MAGGI',
+'SALSA INGLESA',
+'CHILE ESPECIAL',
+'CHILE COSTA BRAVA',
+'SAL Y LIMON'
+],
+
+tamaños:[
+
+{nombre:'UNICO',precio:10}
+
+]
+
+},
+
+{
+nombre:'FRESAS CON CREMA 🍓',
+
+agotado:false,
+
+sabores:['CLASICO'],
+
+tamaños:[
+
+{nombre:'UNICO',precio:75}
+
+]
+
+},
+
+{
+nombre:'SUMBANANA 🍌',
+
+agotado:false,
+
+sabores:['PLATANO'],
+
+cereales:[
+'COCO TOSTADO',
+'AMARANTO',
+'NUEZ',
+'GRANILLO DE CHOCOLATE',
+'GRANILLO DE COLORES'
+],
+
+tamaños:[
+
+{nombre:'UNICO',precio:26}
+
+]
+
+},
+
+{
+nombre:'SUMFRESA 🍓',
+
+agotado:false,
+
+sabores:['FRESA'],
+
+cereales:[
+'COCO TOSTADO',
+'AMARANTO',
+'NUEZ',
+'GRANILLO DE CHOCOLATE',
+'GRANILLO DE COLORES'
+],
+
+tamaños:[
+
+{nombre:'UNICO',precio:26}
+
+]
+
+}
+
+],
+
+crepas_dulces:[
+
+{
+nombre:'CREPA DULCE 🥞',
+
+agotado:false,
+
+ingredientes:[
+'QUESO PHILADELPHIA',
+'LECHERA',
+'MERMELADA DE FRESA',
+'MERMELADA DE ZARZAMORA',
+'CAJETA',
+'PLÁTANO',
+'DURAZNO',
+'FRESA'
+],
+
+opciones:[
+
+{
+nombre:'1 INGREDIENTE',
+precio:65,
+limite:1
+},
+
+{
+nombre:'2 INGREDIENTES',
+precio:75,
+limite:2
+},
+
+{
+nombre:'3 INGREDIENTES',
+precio:85,
+limite:3
+}
+
+]
+
+}
+
+],
+
+nieves_base_leche:[
+
+{
+nombre:'NIEVE BASE LECHE 🍦',
+
+agotado:false,
+
+sabores:[
+
+'FERRERO',
+'NUEZ',
+'COCO',
+'CAJETA',
+'CHONGO ZAMORANO',
+'CHOCOLATE',
+'VAINILLA',
+'TARO',
+'MAMEY',
+'PHILADELPHIA',
+'FRESAS CON CREMA',
+'CREMA DE MANGO',
+'GALLETA OREO',
+'CHEESE CAKE',
+'CREMA DE GUAYABA',
+'ELOTE',
+'ENDULZADOS CON STEVIA (YOGURT CON CEREAL)'
+
+],
+
+tamaños:[
+
+{nombre:'MINI',precio:27},
+{nombre:'CHICA',precio:35},
+{nombre:'MEDIANA',precio:39},
+{nombre:'GRANDE',precio:45},
+{nombre:'CONO 2 BOLAS',precio:36},
+{nombre:'CHAROLA 3 BOLAS',precio:45},
+{nombre:'1/2 LITRO',precio:83},
+{nombre:'LITRO',precio:160}
+
+]
+
+}
+
+],
+
+nieves_base_agua:[
+
+{
+nombre:'NIEVE BASE AGUA 🧊',
+
+agotado:false,
+
+sabores:[
+
+'FRUTOS ROJOS',
+'FRESA',
+'LIMÓN',
+'CALIMOCHO',
+'VAMPIRITO',
+'GUANABANA',
+'MANGO',
+'MARACUYA',
+'CALIMOCHO (NIEVE DE LIMON + VINO TINTO)',
+'VAMPIRITO (NIEVE + CHAMOY + TAJIN)'
+
+
+],
+
+tamaños:[
+
+{nombre:'MINI',precio:27},
+{nombre:'CHICA',precio:35},
+{nombre:'MEDIANA',precio:39},
+{nombre:'GRANDE',precio:45},
+{nombre:'CONO 2 BOLAS',precio:36},
+{nombre:'CHAROLA 3 BOLAS',precio:45},
+{nombre:'1/2 LITRO',precio:83},
+{nombre:'LITRO',precio:160}
+
+]
+
+}
+
+],
+
+paletas_base_leche:[
+
+{
+nombre:'PALETA BASE LECHE 🍨',
+
+agotado:false,
+
+precio:24,
+
+sabores:[
+
+'ROMPOPE',
+'NUEZ',
+'CHOCOLATE',
+'VAINILLA',
+'CHICLE',
+'CAPPUCHINO',
+'COCO',
+'PISTACHE',
+'CAJETA',
+'OREO'
+
+],
+
+extras:[
+
+{
+nombre:'CUBIERTA DE CHOCOLATE',
+precio:10
+},
+
+{
+nombre:'CON CEREAL',
+precio:5
+}
+
+]
+
+}
+
+],
+
+paletas_base_agua:[
+
+{
+nombre:'PALETA BASE AGUA 🍭',
+
+agotado:false,
+
+precio:20,
+
+sabores:[
+
+'FRESA',
+'LIMÓN',
+'MANGO',
+'JAMAICA',
+'UVA',
+'TAMARINDO',
+'GROSELLA',
+'MANGO CHAMOY',
+'TAMARINDO CHAMOY'
+
+]
+
+}
+
+],
+
+bolis_base_leche:[
+
+{
+nombre:'BOLI BASE LECHE 🥛',
+
+agotado:false,
+
+precio:20,
+
+sabores:[
+
+'ROMPOPE',
+'NUEZ',
+'CHOCOLATE',
+'VAINILLA',
+'CHICLE',
+'CAPUCHINO',
+'COCO',
+'PISTACHE',
+'CAJETA',
+'OREO'
+
+]
+
+}
+
+],
+
+bolis_base_agua:[
+
+{
+nombre:'BOLI BASE AGUA 💧',
+
+agotado:false,
+
+precio:20,
+
+sabores:[
+
+'FRESA',
+'LIMÓN',
+'MANGO',
+'JAMAICA',
+'UVA',
+'TAMARINDO',
+'GROSELLA',
+'MANGO CHAMOY',
+'GUANABANA',
+'TAMARINDO CHAMOY'
+
+]
+
+}
+
+],
+
+zona_pet:[
+
+{
+nombre:'PALETA PET 🐶',
+
+agotado:false,
+
+precio:10,
+
+descripcion:
+'PALETAS CON YOGURT KETO Y FRUTA NATURAL SIN ENDULZANTES NI SABORIZANTES',
+
+sabores:[
+
+'PLÁTANO',
+'FRAMBUESA',
+'MELON'
+
+]
+
+}
+
+],
+
+}
+
+/* ================= VARIABLES ================= */
+
+let carrito = [];
+
+renderMenu();
+
+let ultimaPaginaProducto = '';
+
+/* CAFE SELECTOR  */
+
+let cafeSeleccionado = null;
+let saborSeleccionado = null;
+let tamañoSeleccionadoCafe = null;
+
+/* ================= RENDER CAFES ================= */
+
+function renderCafe(){
+
+let contenedor = document.getElementById("contenedorCafe");
+
+contenedor.innerHTML = "";
+
+productos.cafes.forEach((p,index)=>{
+
+/* ========= SABORES ========= */
+
+let sabores = "";
+
+if(p.usaSabores){
+
+p.sabores.forEach(s=>{
+
+sabores += `
+
+<button class="opcion-select sabor-btn"
+data-sabor="${s}">
+
+${s}
+
+</button>
+
+`;
+
+});
+
+}
+
+/* ========= LECHES ========= */
+
+let leches = "";
+
+if(p.usaLeche){
+
+p.leches.forEach(l=>{
+
+leches += `
+
+<button class="opcion-select leche-btn"
+data-leche="${l}">
+
+${l}
+
+</button>
+
+`;
+
+});
+
+}
+
+/* ========= TAMAÑOS ========= */
+
+let tamanos = "";
+
+p.tamaños.forEach(t=>{
+
+tamanos += `
+
+<button class="opcion-select tam-btn"
+data-nombre="${t.nombre}"
+data-precio="${t.precio}">
+
+${t.nombre} - $${t.precio}
+
+</button>
+
+`;
+
+});
+
+/* ========= CARD ========= */
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN TAMAÑO
+</div>
+
+<div>
+${tamanos}
+</div>
+
+${p.usaSabores ? `
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+` : ``}
+
+${p.usaLeche ? `
+
+<div class="carrito-detalle">
+ELIGE TIPO DE LECHE
+</div>
+
+<div>
+${leches}
+</div>
+
+` : ``}
+
+<button class="btn agregar"
+onclick="agregarCafe(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+/* ================= RENDER BEBIDAS ================= */
+
+function renderBebidas(){
+
+let contenedor = document.getElementById("contenedorBebidas");
+contenedor.innerHTML = "";
+
+productos.bebidas.forEach((p,index)=>{
+
+let sabores = "";
+
+p.sabores.forEach(s=>{
+
+sabores += `
+<button class="opcion-select sabor-btn" data-sabor="${s}">
+${s}
+</button>
+`;
+
+});
+
+let leches = "";
+
+if(p.usaLeche){
+
+p.leches.forEach(l=>{
+
+leches += `
+<button class="opcion-select leche-btn" data-leche="${l}">
+${l}
+</button>
+`;
+
+});
+
+}
+
+let tamanos = "";
+
+p.tamaños.forEach(t=>{
+
+tamanos += `
+<button class="opcion-select tam-btn"
+data-nombre="${t.nombre}"
+data-precio="${t.precio}">
+${t.nombre} - $${t.precio}
+</button>
+`;
+
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN TAMAÑO
+</div>
+
+<div>
+${tamanos}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+${p.usaLeche ? `
+
+<div class="carrito-detalle">
+ELIGE TIPO DE LECHE
+</div>
+
+<div>
+${leches}
+</div>
+
+` : ``}
+
+<button class="btn agregar"
+onclick="agregarBebida(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+/* ================= AGREGAR BEBIDA ================= */
+
+function agregarBebida(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let tam = card.querySelector('.tam-btn.activo');
+let sabor = card.querySelector('.sabor-btn.activo');
+let leche = card.querySelector('.leche-btn.activo');
+
+if(!tam || !sabor){
+
+mostrarToast('ELIGE TAMAÑO Y SABOR');
+return;
+
+}
+
+let producto = productos.bebidas[index];
+
+if(producto.usaLeche && !leche){
+
+mostrarToast('ELIGE TIPO DE LECHE');
+return;
+
+}
+
+let detalle =
+'TAMAÑO: ' + tam.dataset.nombre +
+'\nSABOR: ' + sabor.dataset.sabor;
+
+if(producto.usaLeche){
+
+detalle +=
+'\nLECHE: ' + leche.dataset.leche;
+
+}
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle: detalle,
+
+precio: Number(tam.dataset.precio)
+
+});
+
+}
+
+/* ================= RENDER SNACKS ================= */
+
+function renderSnacks(){
+
+let contenedor = document.getElementById("contenedorSnacks");
+contenedor.innerHTML = "";
+
+productos.snacks.forEach((p,index)=>{
+
+let sabores = "";
+
+p.sabores.forEach(s=>{
+
+sabores += `
+<button class="opcion-select sabor-btn" data-sabor="${s}">
+${s}
+</button>
+`;
+
+});
+
+let tamanos = "";
+
+p.tamaños.forEach(t=>{
+
+tamanos += `
+<button class="opcion-select tam-btn"
+data-nombre="${t.nombre}"
+data-precio="${t.precio}">
+${t.nombre} - $${t.precio}
+</button>
+`;
+
+});
+
+let opcionales = "";
+
+if(p.opcionales){
+
+p.opcionales.forEach(o=>{
+
+opcionales += `
+<button class="opcion-select opcional-btn"
+data-opcional="${o}">
+${o}
+</button>
+`;
+
+});
+
+}
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UNA OPCIÓN
+</div>
+
+<div>
+${tamanos}
+</div>
+
+<div style="margin-top:10px;">
+${sabores}
+</div>
+
+${p.opcionales ? `
+
+<div class="carrito-detalle">
+OPCIONAL (SOLO 1)
+</div>
+
+<div>
+${opcionales}
+</div>
+
+` : ``}
+
+${p.cereales ? `
+
+<div class="carrito-detalle">
+CEREAL (SOLO 1)
+</div>
+
+<div>
+${p.cereales.map(c=>`
+<button class="opcion-select cereal-btn" data-cereal="${c}">
+${c}
+</button>
+`).join('')}
+</div>
+
+` : ``}
+
+<button class="btn agregar"
+onclick="agregarSnack(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+/* ================= AGREGAR SNACK ================= */
+
+function agregarSnack(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let tam = card.querySelector('.tam-btn.activo');
+let sabor = card.querySelector('.sabor-btn.activo');
+
+if(!tam || !sabor){
+
+mostrarToast('ELIGE UNA OPCIÓN');
+return;
+
+}
+
+let producto = productos.snacks[index];
+
+let opcional = card.querySelector('.opcional-btn.activo');
+
+let detalle =
+'TAMAÑO: ' + tam.dataset.nombre +
+'\nOPCIÓN: ' + sabor.dataset.sabor;
+
+if(opcional){
+
+detalle +=
+'\nOPCIONAL: ' + opcional.dataset.opcional;
+
+}
+
+let cereal = card.querySelector('.cereal-btn.activo');
+
+if(cereal){
+
+detalle +=
+'\nCEREAL: ' + cereal.dataset.cereal;
+
+}
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle: detalle,
+
+precio: Number(tam.dataset.precio)
+
+});
+
+}
+
+/* ================= RENDER FRAPPE  ================= */
+
+
+function renderFrappes(){
+
+let contenedor = document.getElementById("contenedorFrappes");
+contenedor.innerHTML = "";
+
+productos.frappes.forEach((p,index)=>{
+
+let sabores = "";
+p.sabores.forEach(s=>{
+sabores += `<button class="opcion-select sabor-btn" data-sabor="${s}">${s}</button>`;
+});
+
+let leches = "";
+p.leches.forEach(l=>{
+leches += `<button class="opcion-select leche-btn" data-leche="${l}">${l}</button>`;
+});
+
+let tamanos = "";
+p.tamaños.forEach(t=>{
+tamanos += `<button class="opcion-select tam-btn" data-nombre="${t.nombre}" data-precio="${t.precio}">${t.nombre} - $${t.precio}</button>`;
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN TAMAÑO
+</div>
+
+<div>
+${tamanos}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+<div class="carrito-detalle">
+ELIGE TIPO DE LECHE
+</div>
+
+<div>
+${leches}
+</div>
+
+<button class="btn agregar"
+onclick="agregarFrappe(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+function activarSelecciones(){
+
+  document.querySelectorAll('.carrito-card').forEach(card=>{
+
+    card.querySelectorAll('.tam-btn').forEach(btn=>{
+      btn.onclick = () => {
+        card.querySelectorAll('.tam-btn').forEach(b=>{
+          b.classList.remove('activo');
+        });
+        btn.classList.add('activo');
+      };
+    });
+
+    card.querySelectorAll('.sabor-btn').forEach(btn=>{
+      btn.onclick = () => {
+        card.querySelectorAll('.sabor-btn').forEach(b=>{
+          b.classList.remove('activo');
+        });
+        btn.classList.add('activo');
+      };
+    });
+
+    card.querySelectorAll('.leche-btn').forEach(btn=>{
+      btn.onclick = () => {
+        card.querySelectorAll('.leche-btn').forEach(b=>{
+          b.classList.remove('activo');
+        });
+        btn.classList.add('activo');
+      };
+    });
+
+    card.querySelectorAll('.opcional-btn').forEach(btn=>{
+      btn.onclick = () => {
+        card.querySelectorAll('.opcional-btn').forEach(b=>{
+          b.classList.remove('activo');
+        });
+        btn.classList.add('activo');
+      };
+    });
+
+    card.querySelectorAll('.cereal-btn').forEach(btn=>{
+      btn.onclick = () => {
+        card.querySelectorAll('.cereal-btn').forEach(b=>{
+          b.classList.remove('activo');
+        });
+        btn.classList.add('activo');
+      };
+    });
+
+  });
+
+}
+
+function agregarCafe(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let tam = card.querySelector('.tam-btn.activo');
+
+let sabor = card.querySelector('.sabor-btn.activo');
+
+let leche = card.querySelector('.leche-btn.activo');
+
+let producto = productos.cafes[index];
+
+if(!tam){
+
+mostrarToast('ELIGE UN TAMAÑO');
+
+return;
+
+}
+
+if(producto.usaSabores && !sabor){
+
+mostrarToast('ELIGE UN SABOR');
+
+return;
+
+}
+
+if(producto.usaLeche && !leche){
+
+mostrarToast('ELIGE TIPO DE LECHE');
+
+return;
+
+}
+
+let detalle =
+'TAMAÑO: ' + tam.dataset.nombre;
+
+if(producto.usaSabores){
+
+detalle +=
+'\nSABOR: ' + sabor.dataset.sabor;
+
+}
+
+if(producto.usaLeche){
+
+detalle +=
+'\nLECHE: ' + leche.dataset.leche;
+
+}
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle: detalle,
+
+precio: Number(tam.dataset.precio)
+
+});
+
+}
+
+function agregarFrappe(index, btn){
+
+let card = btn.closest('.carrito-card');
+
+let tam = card.querySelector('.tam-btn.activo');
+let sabor = card.querySelector('.sabor-btn.activo');
+let leche = card.querySelector('.leche-btn.activo');
+
+if(!tam || !sabor || !leche){
+
+mostrarToast('ELIGE TAMAÑO, SABOR Y LECHE');
+return;
+
+}
+
+let producto = productos.frappes[index];
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle:
+'TAMAÑO: ' + tam.dataset.nombre +
+'\nSABOR: ' + sabor.dataset.sabor +
+'\nLECHE: ' + leche.dataset.leche,
+
+precio: Number(tam.dataset.precio)
+
+});
+
+}
+
+
+/* ================= CREPAS RENDER Y CONFIGURACION ================= */
+
+/* ================= RENDER CREPAS DULCES ================= */
+
+function renderCrepasDulces(){
+
+let contenedor =
+document.getElementById("contenedorCrepasDulces");
+
+contenedor.innerHTML = "";
+
+productos.crepas_dulces.forEach((p,index)=>{
+
+let opciones = "";
+
+p.opciones.forEach((o,i)=>{
+
+opciones += `
+
+<button
+class="opcion-select opcion-crepa"
+data-limite="${o.limite}"
+data-precio="${o.precio}"
+data-nombre="${o.nombre}">
+
+${o.nombre} - $${o.precio}
+
+</button>
+
+`;
+
+});
+
+let ingredientes = "";
+
+p.ingredientes.forEach(i=>{
+
+ingredientes += `
+
+<button
+class="opcion-select ingrediente-btn"
+data-ingrediente="${i}">
+
+${i}
+
+</button>
+
+`;
+
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre}
+</div>
+
+<div class="carrito-detalle">
+ELIGE TU OPCIÓN
+</div>
+
+<div>
+${opciones}
+</div>
+
+<div class="carrito-detalle">
+SELECCIONA INGREDIENTES
+</div>
+
+<div>
+${ingredientes}
+</div>
+
+<button class="btn agregar"
+onclick="agregarCrepaDulce(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarCrepas();
+
+}
+
+/* ================= ACTIVAR CREPAS ================= */
+
+function activarCrepas(){
+
+document.querySelectorAll('.carrito-card').forEach(card=>{
+
+/* OPCION */
+
+card.querySelectorAll('.opcion-crepa').forEach(btn=>{
+
+btn.onclick = ()=>{
+
+card.querySelectorAll('.opcion-crepa')
+.forEach(b=>b.classList.remove('activo'));
+
+btn.classList.add('activo');
+
+/* LIMPIAR INGREDIENTES */
+card.querySelectorAll('.ingrediente-btn')
+.forEach(i=>i.classList.remove('activo'));
+
+};
+
+});
+
+/* INGREDIENTES */
+
+card.querySelectorAll('.ingrediente-btn').forEach(btn=>{
+
+btn.onclick = ()=>{
+
+let opcion =
+card.querySelector('.opcion-crepa.activo');
+
+if(!opcion){
+
+mostrarToast('ELIGE UNA OPCIÓN');
+return;
+
+}
+
+let limite =
+Number(opcion.dataset.limite);
+
+let activos =
+card.querySelectorAll('.ingrediente-btn.activo');
+
+if(btn.classList.contains('activo')){
+
+btn.classList.remove('activo');
+return;
+
+}
+
+if(activos.length >= limite){
+
+mostrarToast(
+'SOLO PUEDES ELEGIR ' + limite
+);
+
+return;
+
+}
+
+btn.classList.add('activo');
+
+};
+
+});
+
+});
+
+}
+
+/* ================= AGREGAR CREPA ================= */
+
+function agregarCrepaDulce(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let opcion =
+card.querySelector('.opcion-crepa.activo');
+
+if(!opcion){
+
+mostrarToast('ELIGE UNA OPCIÓN');
+return;
+
+}
+
+let ingredientes =
+card.querySelectorAll('.ingrediente-btn.activo');
+
+let limite =
+Number(opcion.dataset.limite);
+
+if(ingredientes.length !== limite){
+
+mostrarToast(
+'DEBES ELEGIR EXACTAMENTE ' + limite + ' INGREDIENTE(S)'
+);
+
+return;
+
+}
+
+let lista = [];
+
+ingredientes.forEach(i=>{
+lista.push(i.dataset.ingrediente);
+});
+
+let producto =
+productos.crepas_dulces[index];
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle:
+'OPCIÓN: ' + opcion.dataset.nombre +
+'\nINGREDIENTES: ' + lista.join(', '),
+
+precio: Number(opcion.dataset.precio)
+
+});
+
+}
+
+/* ================= NIEVES BASE LECHE, AGUA Y CONFIGURACION ================= */
+
+/* ================= RENDER NIEVES BASE LECHE ================= */
+
+function renderNievesBaseLeche(){
+
+let contenedor =
+document.getElementById("contenedorNievesBaseLeche");
+
+contenedor.innerHTML = "";
+
+productos.nieves_base_leche.forEach((p,index)=>{
+
+let sabores = "";
+
+p.sabores.forEach(s=>{
+
+sabores += `
+
+<button
+class="opcion-select sabor-btn"
+data-sabor="${s}">
+
+${s}
+
+</button>
+
+`;
+
+});
+
+let tamanos = "";
+
+p.tamaños.forEach(t=>{
+
+tamanos += `
+
+<button
+class="opcion-select tam-btn"
+data-nombre="${t.nombre}"
+data-precio="${t.precio}">
+
+${t.nombre} - $${t.precio}
+
+</button>
+
+`;
+
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN TAMAÑO
+</div>
+
+<div>
+${tamanos}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+<button class="btn agregar"
+onclick="agregarNieveBaseLeche(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+/* ================= AGREGAR NIEVE BASE LECHE ================= */
+
+function agregarNieveBaseLeche(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let tam =
+card.querySelector('.tam-btn.activo');
+
+let sabor =
+card.querySelector('.sabor-btn.activo');
+
+if(!tam || !sabor){
+
+mostrarToast(
+'ELIGE TAMAÑO Y SABOR'
+);
+
+return;
+
+}
+
+let producto =
+productos.nieves_base_leche[index];
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle:
+'TAMAÑO: ' + tam.dataset.nombre +
+'\nSABOR: ' + sabor.dataset.sabor,
+
+precio: Number(tam.dataset.precio)
+
+});
+
+}
+
+/* ================= RENDER NIEVES BASE AGUA ================= */
+
+function renderNievesBaseAgua(){
+
+let contenedor =
+document.getElementById("contenedorNievesBaseAgua");
+
+contenedor.innerHTML = "";
+
+productos.nieves_base_agua.forEach((p,index)=>{
+
+let sabores = "";
+
+p.sabores.forEach(s=>{
+
+sabores += `
+
+<button
+class="opcion-select sabor-btn"
+data-sabor="${s}">
+
+${s}
+
+</button>
+
+`;
+
+});
+
+let tamanos = "";
+
+p.tamaños.forEach(t=>{
+
+tamanos += `
+
+<button
+class="opcion-select tam-btn"
+data-nombre="${t.nombre}"
+data-precio="${t.precio}">
+
+${t.nombre} - $${t.precio}
+
+</button>
+
+`;
+
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN TAMAÑO
+</div>
+
+<div>
+${tamanos}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+<button class="btn agregar"
+onclick="agregarNieveBaseAgua(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+/* ================= AGREGAR NIEVE BASE AGUA ================= */
+
+function agregarNieveBaseAgua(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let tam =
+card.querySelector('.tam-btn.activo');
+
+let sabor =
+card.querySelector('.sabor-btn.activo');
+
+if(!tam || !sabor){
+
+mostrarToast(
+'ELIGE TAMAÑO Y SABOR'
+);
+
+return;
+
+}
+
+let producto =
+productos.nieves_base_agua[index];
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle:
+'TAMAÑO: ' + tam.dataset.nombre +
+'\nSABOR: ' + sabor.dataset.sabor,
+
+precio: Number(tam.dataset.precio)
+
+});
+
+}
+
+/* ================= RENDER PALETAS BASE LECHE ================= */
+
+function renderPaletasBaseLeche(){
+
+let contenedor =
+document.getElementById("contenedorPaletasBaseLeche");
+
+contenedor.innerHTML = "";
+
+productos.paletas_base_leche.forEach((p,index)=>{
+
+let sabores = "";
+
+p.sabores.forEach(s=>{
+
+sabores += `
+
+<button
+class="opcion-select sabor-btn"
+data-sabor="${s}">
+
+${s}
+
+</button>
+
+`;
+
+});
+
+let extras = "";
+
+p.extras.forEach(e=>{
+
+extras += `
+
+<button
+class="opcion-select extra-btn"
+data-extra="${e.nombre}"
+data-precio="${e.precio}">
+
+${e.nombre} +$${e.precio}
+
+</button>
+
+`;
+
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre} - $${p.precio}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+<div class="carrito-detalle">
+EXTRAS OPCIONALES
+</div>
+
+<div>
+${extras}
+</div>
+
+<button class="btn agregar"
+onclick="agregarPaletaLeche(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarPaletasLeche();
+
+}
+
+/* ================= ACTIVAR PALETAS LECHE ================= */
+
+function activarPaletasLeche(){
+
+document.querySelectorAll('.carrito-card').forEach(card=>{
+
+/* SABOR */
+
+card.querySelectorAll('.sabor-btn').forEach(btn=>{
+
+btn.onclick = ()=>{
+
+card.querySelectorAll('.sabor-btn')
+.forEach(b=>b.classList.remove('activo'));
+
+btn.classList.add('activo');
+
+};
+
+});
+
+/* EXTRAS */
+
+card.querySelectorAll('.extra-btn').forEach(btn=>{
+
+btn.onclick = ()=>{
+
+btn.classList.toggle('activo');
+
+};
+
+});
+
+});
+
+}
+
+/* ================= AGREGAR PALETA LECHE ================= */
+
+function agregarPaletaLeche(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let sabor =
+card.querySelector('.sabor-btn.activo');
+
+if(!sabor){
+
+mostrarToast('ELIGE UN SABOR');
+return;
+
+}
+
+let producto =
+productos.paletas_base_leche[index];
+
+let extrasSeleccionados =
+card.querySelectorAll('.extra-btn.activo');
+
+let extrasTexto = [];
+let totalExtras = 0;
+
+extrasSeleccionados.forEach(e=>{
+
+extrasTexto.push(e.dataset.extra);
+
+totalExtras +=
+Number(e.dataset.precio);
+
+});
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle:
+'SABOR: ' + sabor.dataset.sabor +
+
+(extrasTexto.length
+? '\nEXTRAS: ' + extrasTexto.join(', ')
+: ''),
+
+precio:
+producto.precio + totalExtras
+
+});
+
+}
+
+/* ================= RENDER PALETAS BASE AGUA ================= */
+
+function renderPaletasBaseAgua(){
+
+let contenedor =
+document.getElementById("contenedorPaletasBaseAgua");
+
+contenedor.innerHTML = "";
+
+productos.paletas_base_agua.forEach((p,index)=>{
+
+let sabores = "";
+
+p.sabores.forEach(s=>{
+
+sabores += `
+
+<button
+class="opcion-select sabor-btn"
+data-sabor="${s}">
+
+${s}
+
+</button>
+
+`;
+
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre} - $${p.precio}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+<button class="btn agregar"
+onclick="agregarPaletaAgua(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+/* ================= AGREGAR PALETA AGUA ================= */
+
+function agregarPaletaAgua(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let sabor =
+card.querySelector('.sabor-btn.activo');
+
+if(!sabor){
+
+mostrarToast('ELIGE UN SABOR');
+return;
+
+}
+
+let producto =
+productos.paletas_base_agua[index];
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle:
+'SABOR: ' + sabor.dataset.sabor,
+
+precio: producto.precio
+
+});
+
+}
+
+/* ================= RENDER BOLIS BASE LECHE ================= */
+
+function renderBolisBaseLeche(){
+
+let contenedor =
+document.getElementById("contenedorBolisBaseLeche");
+
+contenedor.innerHTML = "";
+
+productos.bolis_base_leche.forEach((p,index)=>{
+
+let sabores = "";
+
+p.sabores.forEach(s=>{
+
+sabores += `
+
+<button
+class="opcion-select sabor-btn"
+data-sabor="${s}">
+
+${s}
+
+</button>
+
+`;
+
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre} - $${p.precio}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+<button class="btn agregar"
+onclick="agregarBoliLeche(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+/* ================= AGREGAR BOLI LECHE ================= */
+
+function agregarBoliLeche(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let sabor =
+card.querySelector('.sabor-btn.activo');
+
+if(!sabor){
+
+mostrarToast('ELIGE UN SABOR');
+return;
+
+}
+
+let producto =
+productos.bolis_base_leche[index];
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle:
+'SABOR: ' + sabor.dataset.sabor,
+
+precio: producto.precio
+
+});
+
+}
+
+/* ================= RENDER BOLIS BASE AGUA ================= */
+
+function renderBolisBaseAgua(){
+
+let contenedor =
+document.getElementById("contenedorBolisBaseAgua");
+
+contenedor.innerHTML = "";
+
+productos.bolis_base_agua.forEach((p,index)=>{
+
+let sabores = "";
+
+p.sabores.forEach(s=>{
+
+sabores += `
+
+<button
+class="opcion-select sabor-btn"
+data-sabor="${s}">
+
+${s}
+
+</button>
+
+`;
+
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre} - $${p.precio}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+<button class="btn agregar"
+onclick="agregarBoliAgua(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+/* ================= AGREGAR BOLI AGUA ================= */
+
+function agregarBoliAgua(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let sabor =
+card.querySelector('.sabor-btn.activo');
+
+if(!sabor){
+
+mostrarToast('ELIGE UN SABOR');
+return;
+
+}
+
+let producto =
+productos.bolis_base_agua[index];
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle:
+'SABOR: ' + sabor.dataset.sabor,
+
+precio: producto.precio
+
+});
+
+}
+
+/* ================= RENDER ZONA PET ================= */
+
+function renderZonaPet(){
+
+let contenedor =
+document.getElementById("contenedorZonaPet");
+
+contenedor.innerHTML = "";
+
+productos.zona_pet.forEach((p,index)=>{
+
+let sabores = "";
+
+p.sabores.forEach(s=>{
+
+sabores += `
+
+<button
+class="opcion-select sabor-btn"
+data-sabor="${s}">
+
+${s}
+
+</button>
+
+`;
+
+});
+
+contenedor.innerHTML += `
+
+<div class="carrito-card">
+
+<div class="carrito-nombre">
+${p.nombre} - $${p.precio}
+</div>
+
+<div class="carrito-detalle">
+${p.descripcion}
+</div>
+
+<div class="carrito-detalle">
+ELIGE UN SABOR
+</div>
+
+<div>
+${sabores}
+</div>
+
+<button class="btn agregar"
+onclick="agregarZonaPet(${index},this)">
+🛒 AGREGAR
+</button>
+
+</div>
+
+`;
+
+});
+
+activarSelecciones();
+
+}
+
+/* ================= AGREGAR ZONA PET ================= */
+
+function agregarZonaPet(index,btn){
+
+let card = btn.closest('.carrito-card');
+
+let sabor =
+card.querySelector('.sabor-btn.activo');
+
+if(!sabor){
+
+mostrarToast('ELIGE UN SABOR');
+return;
+
+}
+
+let producto =
+productos.zona_pet[index];
+
+actualizarCarrito({
+
+nombre: producto.nombre,
+
+detalle:
+'SABOR: ' + sabor.dataset.sabor,
+
+precio: producto.precio
+
+});
+
+} 
+/* ================= PAGINAS ================= */
+
+
+function showPage(id){
+
+document.querySelectorAll('.page')
+.forEach(p=>{
+p.classList.remove('active');
+});
+
+/* limpiar seleccionados */
+document.querySelectorAll(".selected")
+.forEach(btn=>{
+btn.classList.remove("selected");
+});
+
+document.getElementById(id).classList.add('active');
+
+window.scrollTo(0,0);
+
+
+/* ================= RENDERS ================= */
+
+if(id === "cafe"){
+  renderCafe();
+}
+
+if(id === "frappes"){
+  renderFrappes();
+}
+
+if(id === "bebidas"){
+  renderBebidas();
+}
+
+if(id === "snacks"){
+  renderSnacks();
+}
+
+if(id === "crepas_dulces"){
+  renderCrepasDulces();
+}
+
+if(id === "nieves_base_leche"){
+  renderNievesBaseLeche();
+}
+
+if(id === "nieves_base_agua"){
+  renderNievesBaseAgua();
+}
+
+if(id === "bolis_base_leche"){
+  renderBolisBaseLeche();
+}
+
+if(id === "bolis_base_agua"){
+  renderBolisBaseAgua();
+}
+
+if(id === "paletas_base_leche"){
+  renderPaletasBaseLeche();
+}
+
+if(id === "paletas_base_agua"){
+  renderPaletasBaseAgua();
+}
+
+if(id === "zona_pet"){
+  renderZonaPet();
+}
+
+/* ================= CARRITO ================= */
+
+if(id === "carrito"){
+
+renderCarrito();
+
+/* BLOQUEAR ZONAS SI AÚN NO ELIGE SERVICIO */
+if(tipo != "2"){
+
+document.querySelectorAll(".zonaBtn")
+.forEach(z => {
+
+z.classList.remove("selected");
+
+z.style.pointerEvents = "none";
+z.style.opacity = "0.45";
+z.style.filter = "grayscale(1)";
+
+});
+
+}else{
+
+document.querySelectorAll(".zonaBtn")
+.forEach(z => {
+
+z.style.pointerEvents = "auto";
+z.style.opacity = "1";
+z.style.filter = "none";
+
+});
+
+}
+
+}
+
+}
+
+
+/* ================= TOAST ================= */
+
+function mostrarToast(texto){
+
+let toast =
+document.getElementById('toast');
+
+toast.innerText = texto;
+
+toast.classList.add('show');
+
+setTimeout(()=>{
+toast.classList.remove('show');
+},2000);
+
+}
+
+/* ================= SELECCIONAR OPCION ================= */
+
+function seleccionarOpcion(btn,tipo){
+
+let contenedor =
+btn.parentElement;
+
+let botones =
+contenedor.querySelectorAll("." + tipo);
+
+botones.forEach(b=>{
+b.classList.remove('selected');
+});
+
+btn.classList.add('selected');
+
+}
+
+/* ============ SELECCION MULTIPLE ============ */
+
+function seleccionarMultiple(btn,tipo,limite){
+
+let contenedor =
+btn.parentElement;
+
+/* TODOS LOS BOTONES DEL MISMO TIPO */
+
+let botones =
+contenedor.querySelectorAll("." + tipo);
+
+/* SI YA ESTABA SELECCIONADO */
+
+if(btn.classList.contains('selected')){
+
+btn.classList.remove('selected');
+
+return;
+
+}
+
+/* CONTAR SELECCIONADOS */
+
+let seleccionados =
+contenedor.querySelectorAll(
+"." + tipo + ".selected"
+);
+
+/* BLOQUEAR SI SUPERA LIMITE */
+
+if(seleccionados.length >= limite){
+
+mostrarToast(
+'SOLO PUEDES ELEGIR ' + limite
+);
+
+return;
+
+}
+
+/* AGREGAR */
+
+btn.classList.add('selected');
+
+}
+
+/* ================= AGREGAR AL CARRITO ================= */
+
+function actualizarCarrito(producto){
+
+carrito.push(producto);
+
+document.getElementById('contador')
+.innerText = carrito.length;
+
+mostrarToast('PRODUCTO AGREGADO');
+
+}
+
+/* ================= RENDER CARRITO ================= */
+
+function renderCarrito(){
+
+let lista = document.getElementById('listaCarrito');
+lista.innerHTML = '';
+
+let total = 0;
+
+if(carrito.length === 0){
+lista.innerHTML = `
+<div class="item">
+TU CARRITO ESTÁ VACÍO
+</div>`;
+document.getElementById('totalCarrito').innerText = 'TOTAL: $0';
+return;
+}
+
+carrito.forEach((producto,index)=>{
+
+total += producto.precio;
+
+lista.innerHTML += `
+<div class="carrito-card">
+
+<div class="carrito-header">
+🧋 PRODUCTO ${index + 1}
+</div>
+
+<div class="carrito-nombre">
+${producto.nombre}
+</div>
+
+<div class="carrito-detalle">
+${producto.detalle.replace(/\n/g,"<br>")}
+</div>
+
+<div class="carrito-precio">
+$${producto.precio}
+</div>
+
+<button class="btn back" onclick="eliminarProducto(${index})">
+❌ ELIMINAR
+</button>
+
+</div>
+`;
+});
+
+document.getElementById('totalCarrito').innerText = 'TOTAL: $' + total;
+
+}
+
+/* ================= ELIMINAR ================= */
+
+function eliminarProducto(index){
+
+carrito.splice(index,1);
+
+document.getElementById('contador')
+.innerText = carrito.length;
+
+renderCarrito();
+
+mostrarToast('PRODUCTO ELIMINADO');
+
+}
+
+/* ================= FINALIZAR PRODUCTO ================= */
+
+function finalizarProducto(pageId,nombre,precio,reglas){
+
+ultimaPaginaProducto = pageId;
+
+let page =
+document.getElementById(pageId);
+
+let detalle = "";
+
+
+
+/* ================= EXTRAS CON COSTO ================= */
+
+let extrasSeleccionados =
+page.querySelectorAll(".extra.selected");
+
+let totalExtras = 0;
+
+extrasSeleccionados.forEach(extra=>{
+
+totalExtras += Number(
+extra.dataset.precio || 30
+);
+
+});
+
+precio += totalExtras;
+
+
+/* DETENER SI HAY ERROR */
+
+if(error){
+return;
+}
+
+
+/* ================= CREAR PRODUCTO ================= */
+
+let producto = {
+
+nombre: nombre,
+
+detalle: detalle.trim(),
+
+precio: precio
+
+};
+
+
+/* ================= AGREGAR ================= */
+
+actualizarCarrito(producto);
+
+
+/* ================= IR AL CARRITO ================= */
+
+showPage('carrito');
+showPage(ultimaPaginaProducto);
+}
+
+
+/* ================= VARIABLES GLOBALES ================= */
+
+let tipo = null;
+let zona = null;
+let ADMIN = false;
+let PASSWORD = "karycardenas";
+
+let modoAdmin = "";
+
+let productoSeleccionadoEditar = null;
+
+function seleccionarProductoEditar(categoria,index){
+
+productoSeleccionadoEditar = {
+categoria: categoria,
+index: index
+};
+
+document.querySelectorAll('.producto-editar-btn')
+.forEach(btn=>{
+btn.classList.remove('selected');
+});
+
+document.getElementById('editar_' + categoria + '_' + index)
+.classList.add('selected');
+
+let productoBtn =
+document.getElementById('editar_' + categoria + '_' + index);
+
+document.querySelectorAll('.panel-editar-inline')
+.forEach(p=>p.remove());
+
+productoBtn.innerHTML += `
+
+<div class="panel-editar-inline">
+
+<div class="item">
+PRODUCTO SELECCIONADO:<br><br>
+${productos[categoria][index].nombre}
+</div>
+
+<button class="btn"
+onclick="event.stopPropagation(); cambiarPrecio('${categoria}', ${index})">
+✏️ EDITAR PRECIO
+</button>
+
+</div>
+
+`;
+
+}
+
+function mostrarListaEditarPrecios(){
+
+let html = `
+
+
+
+`;
+
+Object.keys(productos).forEach(categoria=>{
+
+html += `
+
+<div class="titulo_secundario">🍹 
+${categoria.replaceAll('_',' ').toUpperCase()}
+</div>
+
+`;
+
+productos[categoria].forEach((producto,index)=>{
+
+html += `
+
+<button
+id="editar_${categoria}_${index}"
+class="btn producto-editar-btn"
+onclick="seleccionarProductoEditar('${categoria}', ${index})">
+
+${producto.nombre}
+
+<span class="subtexto">
+${producto.detalle} $${producto.precio}
+${producto.agotado ? '<br>🚫 AGOTADO' : ''}
+</span>
+
+</button>
+
+`;
+
+});
+
+});
+
+
+
+showPage('editar_precios');
+
+document.getElementById('contenedorEditarPrecios').innerHTML = html;
+
+}
+
+
+/* ================= FUNCIONES MODO PROPIETARIO ================= */
+
+function cambiarPrecio(categoria, index){
+
+if(!ADMIN){
+mostrarToast("NO ERES ADMIN");
+return;
+}
+
+let nuevo = prompt("NUEVO PRECIO:");
+
+if(nuevo === null || nuevo === "") return;
+
+productos[categoria][index].precio = Number(nuevo);
+
+mostrarToast("PRECIO ACTUALIZADO");
+
+mostrarListaEditarPrecios();
+}
+
+
+let categoriaSeleccionadaPrecio = null;
+let productoSeleccionadoPrecio = null;
+
+let nuevoProductoTemp = null;
+
+
+let categoriaEliminar = null;
+let indexEliminar = null;
+
+function modoEditarPrecios(){
+
+if(!ADMIN){
+mostrarToast("NO ERES ADMIN");
+return;
+}
+
+showPage("editar_precios");
+renderEditarPrecios();
+
+}
+
+function renderEditarPrecios(){
+
+let contenedor = document.getElementById("contenedorEditarPrecios");
+
+contenedor.innerHTML = "";
+
+Object.keys(productos).forEach(categoria=>{
+
+contenedor.innerHTML += `
+<div class="titulo_secundario">🍹 
+${categoria.replaceAll("_"," ").toUpperCase()}
+</div>
+`;
+
+productos[categoria].forEach((producto,index)=>{
+
+contenedor.innerHTML += `
+<button class="btn"
+onclick="seleccionarProductoPrecio('${categoria}',${index})">
+
+${producto.nombre}
+
+<span class="subtexto">
+PRECIO ACTUAL: $${producto.precio}
+</span>
+
+</button>
+`;
+
+});
+
+});
+
+document.getElementById("accionesEditarPrecio").innerHTML = "";
+
+}
+
+function seleccionarProductoPrecio(categoria,index){
+
+categoriaSeleccionadaPrecio = categoria;
+productoSeleccionadoPrecio = index;
+
+let producto = productos[categoria][index];
+
+document.getElementById("accionesEditarPrecio").innerHTML = `
+
+<div class="item">
+PRODUCTO SELECCIONADO:
+<br><br>
+${producto.nombre}
+<br>
+$${producto.precio}
+</div>
+
+<button class="btn"
+onclick="editarPrecioSeleccionado()">
+✏️ EDITAR PRECIO
+</button>
+
+`;
+
+}
+
+function editarPrecioSeleccionado(){
+
+if(categoriaSeleccionadaPrecio === null || productoSeleccionadoPrecio === null){
+return;
+}
+
+let producto = productos[categoriaSeleccionadaPrecio][productoSeleccionadoPrecio];
+
+let nuevo = prompt("NUEVO PRECIO:", producto.precio);
+
+if(nuevo === null || nuevo === ""){
+return;
+}
+
+producto.precio = Number(nuevo);
+
+mostrarToast("PRECIO ACTUALIZADO");
+
+renderEditarPrecios();
+
+document.getElementById("accionesEditarPrecio").innerHTML = `
+<div class="item">
+NUEVO PRECIO GUARDADO:
+<br><br>
+${producto.nombre}
+<br>
+$${producto.precio}
+</div>
+`;
+
+}
+
+function seleccionarTipo(btn, valor){
+
+tipo = valor;
+
+document.querySelectorAll(".servicioBtn")
+.forEach(b => b.classList.remove("selected"));
+
+btn.classList.add("selected");
+
+/* ACTUALIZAR ZONAS */
+actualizarZonasUI();
+
+}
+
+function seleccionarZona(btn, valor){
+
+zona = valor;
+
+document.querySelectorAll(".zonaBtn")
+.forEach(b => b.classList.remove("selected"));
+
+btn.classList.add("selected");
+}
+
+function actualizarZonasUI(){
+
+let zonas = document.querySelectorAll(".zonaBtn");
+
+if(tipo == "1"){
+// CONSUMO EN LOCAL → bloquear zonas
+zonas.forEach(z => {
+z.classList.remove("selected");
+z.style.pointerEvents = "none";
+z.style.opacity = "0.45";
+z.style.filter = "grayscale(1)";
+});
+
+zona = null;
+
+}else if(tipo == "2"){
+// Envío → activar zonas
+zonas.forEach(z => {
+
+z.style.pointerEvents = "auto";
+
+z.style.opacity = "1";
+
+z.style.filter = "none";
+
+});
+
+}
+
+}
+
+function abrirAdmin(){
+
+let pass = prompt("INGRESA CONTRASEÑA DE ADMIN:");
+
+if(pass === "1234"){
+  ADMIN = true;
+  showPage("admin");
+}else{
+  alert("CONTRASEÑA INCORRECTA");
+}
+
+}
+
+/* ================= ENVIAR PEDIDO ================= */
+
+function enviarPedido(){
+
+if(carrito.length === 0){
+mostrarToast('TU CARRITO ESTÁ VACÍO');
+return;
+}
+
+if(!tipo){
+mostrarToast("Selecciona tipo de servicio");
+return;
+}
+
+
+
+let numero = "523318910509";
+let mensaje = "¡Hola! Me gustaría realizar un pedido:\n";
+
+let total = 0;
+
+
+/* ================= PRODUCTOS ================= */
+
+carrito.forEach((producto,index)=>{
+
+mensaje +=
+"\n🧋 Producto " + (index + 1) +
+"\n" +
+producto.nombre +
+"\n" +
+producto.detalle +
+"\n" +
+"Precio: $" + producto.precio +
+"\n";
+
+total += producto.precio;
+
+});
+
+
+/* ================= SERVICIO ================= */
+
+if(tipo == "1"){
+mensaje += "\n🏪 CONSUMO LOCAL";
+}
+
+if(tipo == "2"){
+mensaje += "\n🥤 RECOGE EN LOCAL";
+}
+
+/* ================= TOTAL FINAL ================= */
+
+mensaje += "\n\n💰 TOTAL: $" + total;
+
+
+/* ================= WHATSAPP ================= */
+
+let url =
+"https://wa.me/" +
+numero +
+"?text=" +
+encodeURIComponent(mensaje);
+
+window.open(url,'_blank');
+}
+
+
+
+
+
+
+
+/* ================= AGREGAR PRODUCTO ================= */
+
+function guardarDatosProducto(){
+
+let nombre =
+document.getElementById("nuevoNombre").value;
+
+let detalle =
+document.getElementById("nuevoDetalle").value;
+
+let precio =
+document.getElementById("nuevoPrecio").value;
+
+if(nombre === "" || detalle === "" || precio === ""){
+
+mostrarToast("COMPLETA TODOS LOS CAMPOS");
+return;
+
+}
+
+nuevoProductoTemp = {
+
+nombre: nombre,
+detalle: detalle,
+precio: Number(precio)
+
+};
+
+mostrarCategoriasAgregar();
+
+mostrarToast("DATOS GUARDADOS");
+
+}
+
+/* ================= MOSTRAR CATEGORIAS ================= */
+
+function mostrarCategoriasAgregar(){
+
+let contenedor =
+document.getElementById("categoriasAgregar");
+
+contenedor.innerHTML = `
+
+<div class="titulo_secundario">🍹 
+📂 SELECCIONA CATEGORÍA
+</div>
+
+`;
+
+Object.keys(productos).forEach(categoria=>{
+
+contenedor.innerHTML += `
+
+<button class="btn"
+onclick="agregarProductoCategoria('${categoria}')">
+
+${categoria.replaceAll("_"," ").toUpperCase()}
+
+</button>
+
+`;
+
+});
+
+}
+
+/* ================= GUARDAR PRODUCTO ================= */
+
+function agregarProductoCategoria(categoria){
+
+if(!nuevoProductoTemp){
+return;
+}
+
+productos[categoria].push({
+
+nombre: nuevoProductoTemp.nombre,
+detalle: nuevoProductoTemp.detalle,
+precio: nuevoProductoTemp.precio
+
+});
+
+mostrarToast("PRODUCTO AGREGADO");
+
+/* LIMPIAR INPUTS */
+
+document.getElementById("nuevoNombre").value = "";
+document.getElementById("nuevoDetalle").value = "";
+document.getElementById("nuevoPrecio").value = "";
+
+document.getElementById("categoriasAgregar").innerHTML = "";
+
+nuevoProductoTemp = null;
+
+}
+
+
+/* ================= MOSTRAR ELIMINAR ================= */
+
+function mostrarEliminarProductos(){
+
+showPage("eliminar_producto");
+
+let contenedor =
+document.getElementById("contenedorEliminarProductos");
+
+contenedor.innerHTML = "";
+
+Object.keys(productos).forEach(categoria=>{
+
+contenedor.innerHTML += `
+
+<div class="titulo_secundario">🍹 
+${categoria.replaceAll("_"," ").toUpperCase()}
+</div>
+
+`;
+
+productos[categoria].forEach((producto,index)=>{
+
+contenedor.innerHTML += `
+
+<button class="btn"
+onclick="seleccionarEliminarProducto('${categoria}',${index})">
+
+${producto.nombre}
+
+<span class="subtexto">
+${producto.detalle} • $${producto.precio}
+</span>
+
+</button>
+
+`;
+
+});
+
+});
+
+}
+
+/* ================= SELECCIONAR PRODUCTO ================= */
+
+function seleccionarEliminarProducto(categoria,index){
+
+categoriaEliminar = categoria;
+indexEliminar = index;
+
+/* QUITAR PANELES ANTERIORES */
+
+document.querySelectorAll('.panel-eliminar-inline')
+.forEach(p => p.remove());
+
+/* BOTON SELECCIONADO */
+
+let boton =
+event.currentTarget;
+
+/* AGREGAR PANEL DE ELIMINAR */
+
+boton.innerHTML += `
+
+<div class="panel-eliminar-inline">
+
+<div class="item">
+PRODUCTO SELECCIONADO:
+<br><br>
+${productos[categoria][index].nombre}
+</div>
+
+<button class="btn back"
+onclick="event.stopPropagation(); eliminarProductoAdmin()">
+
+🗑 ELIMINAR ESTE PRODUCTO
+
+</button>
+
+</div>
+
+`;
+
+}
+
+
+/* ================= ELIMINAR ================= */
+
+function eliminarProductoAdmin(){
+
+if(categoriaEliminar === null || indexEliminar === null){
+return;
+}
+
+productos[categoriaEliminar]
+.splice(indexEliminar,1);
+
+mostrarToast("PRODUCTO ELIMINADO");
+
+mostrarEliminarProductos();
+
+}
+
+
+
+
+
+
+
+
+/* ================= AGOTAR PRODUCTOS ================= */
+
+function modoAgotarProductos(){
+
+showPage("eliminar_producto");
+
+let contenedor =
+document.getElementById("contenedorEliminarProductos");
+
+contenedor.innerHTML = "";
+
+Object.keys(productos).forEach(categoria=>{
+
+contenedor.innerHTML += `
+
+<div class="titulo_secundario">🍹 
+${categoria.replaceAll("_"," ").toUpperCase()}
+</div>
+
+`;
+
+productos[categoria].forEach((producto,index)=>{
+
+contenedor.innerHTML += `
+
+<button class="btn"
+onclick="seleccionarAgotarProducto('${categoria}',${index})">
+
+${producto.nombre}
+
+<span class="subtexto">
+${producto.detalle} • $${producto.precio}
+</span>
+
+</button>
+
+`;
+
+});
+
+});
+
+}
+
+function seleccionarAgotarProducto(categoria,index){
+
+document.querySelectorAll('.panel-agotar-inline')
+.forEach(p => p.remove());
+
+let boton =
+event.currentTarget;
+
+let textoBoton =
+productos[categoria][index].agotado
+? '✅ ACTIVAR PRODUCTO'
+: '🚫 AGOTAR PRODUCTO';
+
+boton.innerHTML += `
+
+<div class="panel-agotar-inline">
+
+<div class="item">
+PRODUCTO SELECCIONADO:
+<br><br>
+${productos[categoria][index].nombre}
+</div>
+
+<button class="btn back"
+onclick="event.stopPropagation(); toggleAgotadoProducto('${categoria}',${index})">
+
+${textoBoton}
+
+</button>
+
+</div>
+
+`;
+
+}
+
+function toggleAgotadoProducto(categoria,index){
+
+productos[categoria][index].agotado =
+!productos[categoria][index].agotado;
+
+mostrarToast(
+productos[categoria][index].agotado
+? "PRODUCTO AGOTADO"
+: "PRODUCTO ACTIVADO"
+);
+
+modoAgotarProductos();
+
+}
+
+/* ================= BLOQUEAR AGOTADOS ================= */
+
+
+function verificarAdmin(){
+
+let pass = document.getElementById("adminPass").value;
+
+if(pass === PASSWORD){
+
+ADMIN = true;
+
+mostrarToast("MODO PROPIETARIO ACTIVADO");
+
+// opcional: ir a inicio o admin panel
+showPage("ajustes");
+
+}else{
+
+mostrarToast("CONTRASEÑA INCORRECTA");
+
+}
+
+}
+
+
+function salirModoPropietario(){
+
+ADMIN = false;
+
+mostrarToast("MODO PROPIETARIO DESACTIVADO");
+
+showPage("inicio");
+
+}
+
+</script>
+<style>
+
+body::before{
+content:'';
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at top left, rgba(255,192,203,.18), transparent 30%),
+radial-gradient(circle at top right, rgba(255,223,120,.18), transparent 30%),
+radial-gradient(circle at bottom left, rgba(120,220,255,.16), transparent 30%),
+radial-gradient(circle at bottom right, rgba(220,170,255,.16), transparent 30%);
+pointer-events:none;
+z-index:-1;
+}
+
+.header{
+background:
+linear-gradient(
+135deg,
+rgba(255,245,250,.98),
+rgba(255,252,225,.96),
+rgba(235,250,255,.96),
+rgba(250,235,255,.96)
+);
+}
+
+.btn{
+border:1px solid rgba(255,105,180,.18);
+}
+
+.btn:hover{
+transform:translateY(-3px) scale(1.03);
+}
+
+.titulo_secundario{
+box-shadow:0 6px 18px rgba(255,105,180,.12);
+}
+
+</style>
